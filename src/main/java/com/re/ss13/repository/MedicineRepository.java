@@ -44,10 +44,10 @@ public class MedicineRepository {
 * Phân tích:
 * HQL được dùng để tìm các thuốc đã hết hạn thông qua entity Medicine
 *
-* - Câu truy vấn lọc các bản ghi có `expiryDate` nhỏ hơn ngày hiện tại
+* - Câu truy vấn lọc các bản ghi có expiryDate nhỏ hơn ngày hiện tại
 * - LocalDate.now() được truyền vào dưới dạng tham số :currentDate
 * - Cách viết này giúp tránh ghép chuỗi trực tiếp, an toàn và dễ bảo trì hơn
- *
+*
 * Ưu điểm của HQL:
 *
 * - Làm việc với entity và thuộc tính Java thay vì tên bảng/cột SQL
